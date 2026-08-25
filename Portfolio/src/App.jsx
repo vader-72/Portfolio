@@ -2,6 +2,11 @@ import { useState } from 'react'
 import React from 'react'
 import Navbar from './Components/Navbar'
 import Hero from './Components/Hero';
+import About from './Components/About';
+import Project from './Components/Project';
+import { Contact } from 'lucide-react';
+import Footer from './Components/Footer';
+import Skills from './Components/Skills';
 
 
 
@@ -12,6 +17,12 @@ const App = () => {
     <div className = {darkMode? "dark":""}>
       <Navbar darkMode={darkMode} setDarkMode = {setDarkMode}/>
       <Hero />
+      <About/>
+      <Skills/>
+     
+      {/* <Project/>
+      <Contact/>
+      <Footer/> */}
     </div>
   )
 }
