@@ -16,7 +16,6 @@ const About = () => {
             <img className ='rounded-full w-80 h-80 ' src={logo}/>
         
         
-        
          
             <p className ='flex m-3 w-[55%] text-indigo-950 dark:text-teal-500 border-l-4 pl-3 '>
              I'm Sadiq, a Full-Stack Developer focused on building modern,
@@ -31,6 +30,7 @@ const About = () => {
         
         
         </div>
+        <Skills/>
        
     </div>
     

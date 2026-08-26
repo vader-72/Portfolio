@@ -22,10 +22,10 @@ const Hero = () => {
             </p>
             
             <div className ='mt-8 '>
-            <button className='cursor-pointer bg-teal-500 dark:bg-teal-600 rounded-full px-2 py-2 font-bold text-sm '>
+            <button className='cursor-pointer bg-teal-500 dark:bg-teal-600 rounded-full hover:bg-teal-700 transition-all px-2 py-2 font-bold text-sm '>
             View work
             </button>
-            <button  className='cursor-pointer bg-teal-500 dark:bg-teal-600 rounded-full px-2 py-2 font-bold text-sm'>
+            <button  className='cursor-pointer bg-teal-500 dark:bg-teal-600 hover:bg-teal-700 transition-all rounded-full px-2 py-2 font-bold text-sm'>
             Contact me 
             </button>
             </div>
