@@ -19,11 +19,11 @@ const App = () => {
       <Navbar darkMode={darkMode} setDarkMode = {setDarkMode}/>
       <Hero />
       <About/>
-      {/* <Skills/> */}
-      <Info/>
-       {/* <Project/>
       
-      <Footer/>   */}
+      <Info/>
+       {/* <Project/> */}
+      
+      <Footer/>  
     </div>
   )
 }

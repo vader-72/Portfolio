@@ -1,8 +1,40 @@
+import { MapPin } from 'lucide-react'
 import React from 'react'
+import { FaGithub, FaInstagram, FaLinkedin, FaTwitter } from 'react-icons/fa'
+import { SiGmail,} from 'react-icons/si'
 
 const Footer = () => {
   return (
-    <div>Footer</div>
+    <div className='bg-white dark:bg-black text-gray-700 dark:text-gray-400 border-t flex items-start  justify-between '>
+        <div className =' w-250 mt-20 ml-10 '>
+            <h1 className ='text-lg font-bold'>SADIQ.DEV</h1>
+            <p className ='w-100 '>
+                Building modern web experiences with React, JavaScript, and creativity. Let's create something amazing together.
+            </p>
+            <div className ='flex-col items-center cursor-pointer'>
+                <SiGmail className ='mt-3 ml-1 '/>
+                < MapPin className ='mt-3 '/>
+            </div>
+            <div className ='flex items-center justify-start gap-5 mt-30  cursor-pointer'>
+                <FaGithub/>
+                <FaInstagram/>
+                <FaTwitter/>
+                <FaLinkedin/>
+            </div>
+            <div className ='py-10 text-sm font-semibold'>
+               <p>Made with passion </p>  
+            </div>
+        </div>
+        <div className ='w-1/4 mt-20 text-sm font-semibold  '>
+         <h2 className = 'text-xl font-bold mb-4'>NAVIGATION</h2>
+         <a href ='/home'><p className ='mt-2'>Home</p></a>
+         <a href ='/about'><p className ='mt-2'>About</p></a>
+         <a href ='/projects'><p className ='mt-2'>Projects</p></a>
+         <a href ='/contact'><p className ='mt-2'>Contact</p></a>
+        </div>
+        
+        <div className ='w-1/4 mt-20'><button className = 'bg-teal-500 text-gray-600 dark:text-gray-700 rounded-md  p-2 hover:bg-teal-600 dark:hover:bg-teal-700'>Let's talk</button></div> 
+    </div>
   )
 }
 

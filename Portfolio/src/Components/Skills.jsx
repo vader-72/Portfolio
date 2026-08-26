@@ -50,84 +50,84 @@ const Skills = () => {
         
     // ]
   return (
-    <div className=' bg-white dark:bg-black flex items-start w-full flex-col not-italic mt-40'>
+    <div className=' bg-white dark:bg-black flex items-start w-full flex-col not-italic mt-40 text-gray-700 dark:text-400'>
         <h1 className = 'flex-start text-9xl font-bold text-indigo-950 dark:text-teal-500 '>SKILLS.</h1>
         
-        <h2 className ='mt-40 text-5xl font-semibold text-indigo-950 dark:text-teal-500'>Languages</h2> 
-        <div className ='  font-semibold text-indigo-950 dark:text-teal-500 flex items-start gap-20'>
+        <h2 className ='mt-40 text-5xl font-semibold '>Languages</h2> 
+        <div className ='  font-semibold flex items-start gap-20'>
            <div className ='p-10 mt-20 hover:bg-teal-600 transition-all rounded-md'>
            
             <FaJs className ='text-5xl'/>
-            <p className='text-sm font-bold '>JavasScript</p>
+            
         </div> 
         <div className ='p-10 mt-20 hover:bg-teal-600 transition-all rounded-md'>
-            <SiTypescript/>
-            <p className='text-sm font-bold '>TypeScript</p>
+            <SiTypescript className ='text-5xl'/>
+    
         </div>
          <div className ='p-10 mt-20 hover:bg-teal-600 transition-all rounded-md'>
-            <FaPython/>
-            <p className='text-sm font-bold '>Python</p>
+            <FaPython className ='text-5xl'/>
+    
         </div>
          <div className ='p-10 mt-20 hover:bg-teal-600 transition-all rounded-md'>
-            <SiCplusplus/>
-            <p className='text-sm font-bold '>C++</p>
+            <SiCplusplus className ='text-5xl'/>
+    
         </div>
         </div>
-        <h2 className ='mt-40 text-5xl font-semibold text-indigo-950 dark:text-teal-500'>Frontend</h2> 
-        <div className ='  font-semibold text-indigo-950 dark:text-teal-500 flex items-start gap-20'>
+        <h2 className ='mt-40 text-5xl font-semibold '>Frontend</h2> 
+        <div className ='  font-semibold flex items-start gap-20'>
            <div className ='p-10 mt-20 hover:bg-teal-600 transition-all rounded-md'>
            
-            <FaReact/>
-            <p className='text-sm font-bold '>React</p>
+            <FaReact className ='text-5xl'/>
+    
         </div> 
         <div className ='p-10 mt-20 hover:bg-teal-600 transition-all rounded-md'>
-            <SiTailwindcss/>
-            <p className='text-sm font-bold '>Tailwind</p>
+            <SiTailwindcss className ='text-5xl'/>
+            
         </div>
          <div className ='p-10 mt-20 hover:bg-teal-600 transition-all rounded-md'>
-            <FaHtml5/>
-            <p className='text-sm font-bold '>html</p>
+            <FaHtml5 className ='text-5xl'/>
+    
         </div>
          <div className ='p-10 mt-20 hover:bg-teal-600 transition-all rounded-md'>
-            <FaCss3Alt/>
-            <p className='text-sm font-bold '>Css</p>
+            <FaCss3Alt className ='text-5xl'/>
+    
         </div>
         </div>
-        <h2 className ='mt-40 text-5xl font-semibold text-indigo-950 dark:text-teal-500'>Backend</h2> 
-        <div className ='  font-semibold text-indigo-950 dark:text-teal-500 flex items-start gap-20'>
+        <h2 className ='mt-40 text-5xl font-semibold'>Backend</h2> 
+        <div className ='  font-semibold flex items-start gap-20'>
            <div className ='p-10 mt-20 hover:bg-teal-600 transition-all rounded-md'>
            
-            <FaNodeJs/>
-            <p className='text-sm font-bold '>Node.Js</p>
+            <FaNodeJs className ='text-5xl'/>
+            
         </div> 
         <div className ='p-10 mt-20  hover:bg-teal-600 transition-all rounded-md'>
-            <SiMongodb/>
-            <p className='text-sm font-bold '>MongoDB</p>
+            <SiMongodb className ='text-5xl'/>
+    
         </div>
          <div className ='p-10 mt-20 hover:bg-teal-600 transition-all rounded-md'>
-            <SiExpress/>
-            <p className='text-sm font-bold '>Express</p>
+            <SiExpress className ='text-5xl'/>
+    
         </div>
         
         </div>
-        <h2 className ='mt-40 text-5xl font-semibold text-indigo-950 dark:text-teal-500'>Tools</h2> 
-        <div className ='  font-semibold text-indigo-950 dark:text-teal-500 flex items-start gap-20'>
+        <h2 className ='mt-40 text-5xl font-semibold '>Tools</h2> 
+        <div className ='  font-semibold flex items-start gap-20'>
            <div className ='p-10 mt-20 hover:bg-teal-600 transition-all rounded-md'>
            
-            <FaGitAlt/>
-            <p className='text-sm font-bold '>Git</p>
+            <FaGitAlt className ='text-5xl'/>
+    
         </div> 
         <div className ='p-10 mt-20 hover:bg-teal-600 transition-all rounded-md'>
-            <FaGithub/>
-            <p className='text-sm font-bold '>Github</p>
+            <FaGithub className ='text-5xl'/>
+    
         </div>
          <div className ='p-10 mt-20 hover:bg-teal-600 transition-all rounded-md'>
-            <SiPostman/>
-            <p className='text-sm font-bold '>Postman</p>
+            <SiPostman className ='text-5xl'/>
+    
         </div>
          <div className ='p-10 mt-20 hover:bg-teal-600 transition-all rounded-md'>
-            <SiVite/>
-            <p className='text-sm font-bold '>Vite</p>
+            <SiVite className ='text-5xl'/>
+    
         </div>
         </div>
         
