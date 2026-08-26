@@ -33,7 +33,7 @@ const Footer = () => {
          <a href ='/contact'><p className ='mt-2'>Contact</p></a>
         </div>
         
-        <div className ='w-1/4 mt-20'><button className = 'bg-teal-500 text-gray-600 dark:text-gray-700 rounded-md  p-2 hover:bg-teal-600 dark:hover:bg-teal-700'>Let's talk</button></div> 
+        <div className ='w-1/4 mt-20'><button className = 'bg-teal-500 text-gray-600 dark:text-gray-700 rounded-md  p-2 hover:opacity-80'>Let's talk</button></div> 
     </div>
   )
 }

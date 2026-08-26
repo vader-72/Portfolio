@@ -4,8 +4,8 @@ import logo from "../assets/sadiq.png"
 const Hero = () => {
   return (
     <div className = 'flex items-start  justify-between  w-full bg-white dark:bg-black text-gray-700 dark:text-gray-400 ' >
-        <div className ='flex flex-col w-[40%] m-10 px-3 items-start '>
-          <div className='flex '>
+        <div className ='mt-40 flex-col w-[40%] px-10 items-start '>
+          <div className='flex'>
             <span className ='text-7xl font-extrabold '>
             SADIQ.</span>
             
@@ -22,10 +22,10 @@ const Hero = () => {
             </p>
             
             <div className ='mt-8 '>
-            <button className='cursor-pointer bg-teal-500 dark:bg-teal-600 rounded-full hover:bg-teal-700 transition-all px-2 py-2 font-bold text-sm '>
+            <button className=' text-black cursor-pointer bg-teal-500 dark:bg-teal-600 rounded-full hover:bg-teal-700 transition-all px-2 py-2 font-bold text-sm '>
             View work
             </button>
-            <button  className='cursor-pointer bg-teal-500 dark:bg-teal-600 hover:bg-teal-700 transition-all rounded-full px-2 py-2 font-bold text-sm'>
+            <button  className='text-black cursor-pointer bg-teal-500 dark:bg-teal-600 hover:bg-teal-700 transition-all rounded-full px-2 py-2 font-bold text-sm'>
             Contact me 
             </button>
             </div>
@@ -35,7 +35,7 @@ const Hero = () => {
         
 
           </div>
-          <div className ='flex'>
+          <div className ='flex mt-30'>
            <img className ='rounded-xl  m-10 h-full w-full ' src ={logo} />
           </div>
        
