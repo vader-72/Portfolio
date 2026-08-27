@@ -34,10 +34,10 @@ const Info = () => {
         
         <div className ='flex p-4 gap-4 px-15 '>
           <a  href='https://github.com/vader-72'><FaGithub className ='text-2xl transition hover:scale-110 duration-300 ease-in-out' /></a>
-          <a href='https://x.com/vader_072'><FaTwitter className ='text-2xl transition hover:scale-110 duration-300 ease-in-out'/></a>
-          <a href='https://www.instagram.com/_sadiq__072/'><FaInstagram className ='text-2xl transition hover:scale-110 duration-300 ease-in-out'/></a>
-          <a href='https://www.linkedin.com/in/muhammad-sadiq-07a45334a/'><FaLinkedin className ='text-2xl transition hover:scale-110 duration-300 ease-in-out'/></a>
-          <a  href='https://www.reddit.com/user/_vader_072/'><FaReddit className ='text-2xl transition hover:scale-110 duration-300 ease-in-out' /></a>
+          <a href='https://x.com/vader_072'><FaTwitter className ='text-2xl transition hover:scale-110 duration-300 ease-in-out' /></a>
+          <a href='https://www.instagram.com/_sadiq__072/'><FaInstagram className ='text-2xl transition hover:scale-110 duration-300 ease-in-out ' /></a>
+          <a href='https://www.linkedin.com/in/muhammad-sadiq-07a45334a/'><FaLinkedin className ='text-2xl transition hover:scale-110 duration-300 ease-in-out' /></a>
+          <a  href='https://www.reddit.com/user/_vader_072/'><FaReddit className ='text-2xl transition hover:scale-110 duration-300 ease-in-out'  /></a>
         </div>
     </div>
 

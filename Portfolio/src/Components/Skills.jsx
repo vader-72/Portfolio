@@ -25,7 +25,8 @@ import {
 
 const Skills = () => {
   return (
-    <div className=' bg-black flex items-start w-full flex-col not-italic mt-40 text-gray-100 mb-10'>
+    <div className=' bg-black flex items-start w-full flex-col not-italic mt-40 text-gray-100 '>
+        <div className ='mb-20 '>
         <h1 className = 'flex-start text-9xl font-bold text-teal-500 '>SKILLS.</h1>
         
         <h2 className ='mt-40 text-5xl font-semibold  ml-10 '>Languages</h2> 
@@ -85,7 +86,7 @@ const Skills = () => {
         </div>
         
         </div>
-        <h2 className ='mt-40 text-5xl font-semibold ml-10'>Tools</h2> 
+        <h2 className ='mt-40 text-5xl font-semibold ml-10 '>Tools</h2> 
         <div className ='  font-semibold flex items-start gap-20 '>
            <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
            
@@ -103,6 +104,7 @@ const Skills = () => {
          <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
             <SiVite className ='text-5xl' color = '#646CFF'/>
     
+        </div>
         </div>
         </div>
         
