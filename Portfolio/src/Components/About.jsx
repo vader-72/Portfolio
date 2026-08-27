@@ -7,8 +7,8 @@ const About = () => {
   return (
     <div className='flex flex-col items-center justify-between font-semibold text-lg italic  w-full  bg-white dark:bg-black text-gray-700 dark:text-gray-400'>
         <div className =' not-italic mt-10'>
-            <p className ='animate-bounce'>About Me</p>
-        <p className ='text-9xl dark:text-teal-500'>The Developer.</p>
+            <p className ='animate-bounce '>About Me</p>
+        <p className ='text-9xl text-teal-500'>The Developer.</p>
         </div>
         <div className = 'flex items-center justify-between mt-40'>
         

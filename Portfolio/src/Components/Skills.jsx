@@ -30,78 +30,78 @@ const Skills = () => {
         
         <h2 className ='mt-40 text-5xl font-semibold  ml-10 '>Languages</h2> 
         <div className ='  font-semibold flex items-start gap-20'>
-           <div className ='p-10 mt-20 transition ease-in-out rounded-md hover:bg-gray-800'>
+           <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40  transition-all  hover:scale-110 duration-800 ease-in-out rounded-md hover:bg-gray-800'>
            
-                <FaJs className ='text-5xl'/>
+                <FaJs className ='text-5xl' color = '#F7DF1E'/>
             
             </div> 
-        <div className ='p-10 mt-20 hover:bg-gray-800 transition-all rounded-md'>
-            <SiTypescript className ='text-5xl'/>
+        <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
+            <SiTypescript className ='text-5xl' color = '#3178C6'/>
     
         </div>
-         <div className ='p-10 mt-20 hover:bg-gray-800 transition-all rounded-md'>
-            <FaPython className ='text-5xl'/>
+         <div className ='p-10 mt-20  border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
+            <FaPython className ='text-5xl' color = '#d2e61f'/>
     
         </div>
-         <div className ='p-10 mt-20 hover:bg-gray-800 transition-all rounded-md'>
-            <SiCplusplus className ='text-5xl'/>
+         <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
+            <SiCplusplus className ='text-5xl' color = '#00599C'/>
     
         </div>
         </div>
         <h2 className ='mt-40 text-5xl font-semibold ml-10'>Frontend</h2> 
         <div className ='  font-semibold flex items-start gap-20'>
-           <div className ='p-10 mt-20 hover:bg-gray-800 transition-all rounded-md'>
+           <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
            
-            <FaReact className ='text-5xl'/>
+            <FaReact className ='text-5xl' color = '#61DAFB'/>
     
         </div> 
-        <div className ='p-10 mt-20 hover:bg-gray-800 transition-all rounded-md'>
-            <SiTailwindcss className ='text-5xl'/>
+        <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
+            <SiTailwindcss className ='text-5xl' color = '#06B6D4'/>
             
         </div>
-         <div className ='p-10 mt-20 hover:bg-gray-800 transition-all rounded-md'>
-            <FaHtml5 className ='text-5xl'/>
+         <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
+            <FaHtml5 className ='text-5xl' color = '#E34F26'/>
     
         </div>
-         <div className ='p-10 mt-20 hover:bg-gray-800 transition-all rounded-md'>
-            <FaCss3Alt className ='text-5xl'/>
+         <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
+            <FaCss3Alt className ='text-5xl' color = '#1572B6'/>
     
         </div>
         </div>
         <h2 className ='mt-40 text-5xl font-semibold  ml-10'>Backend</h2> 
         <div className ='  font-semibold flex items-start gap-20'>
-           <div className ='p-10 mt-20 hover:bg-gray-800 transition-all rounded-md'>
+           <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
            
-            <FaNodeJs className ='text-5xl'/>
+            <FaNodeJs className ='text-5xl' color = '#339933'/>
             
         </div> 
-        <div className ='p-10 mt-20  hover:bg-gray-800 transition-all rounded-md'>
-            <SiMongodb className ='text-5xl'/>
+        <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
+            <SiMongodb className ='text-5xl' color = '#47A248'/>
     
         </div>
-         <div className ='p-10 mt-20 hover:bg-gray-800 transition-all rounded-md'>
-            <SiExpress className ='text-5xl'/>
+         <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
+            <SiExpress className ='text-5xl' color = '#FFFFFF'/>
     
         </div>
         
         </div>
         <h2 className ='mt-40 text-5xl font-semibold ml-10'>Tools</h2> 
         <div className ='  font-semibold flex items-start gap-20 '>
-           <div className ='p-10 mt-20 hover:bg-gray-800 transition-all rounded-md'>
+           <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
            
-            <FaGitAlt className ='text-5xl'/>
+            <FaGitAlt className ='text-5xl' color = '#F05032'/>
     
         </div> 
-        <div className ='p-10 mt-20 hover:bg-gray-800 transition-all rounded-md'>
-            <FaGithub className ='text-5xl'/>
+        <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
+            <FaGithub className ='text-5xl' color = '#FFFFFF'/>
     
         </div>
-         <div className ='p-10 mt-20 hover:bg-gray-800 transition-all rounded-md'>
-            <SiPostman className ='text-5xl'/>
+         <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
+            <SiPostman className ='text-5xl' color = '#FF6C37'/>
     
         </div>
-         <div className ='p-10 mt-20 hover:bg-gray-800 transition-all rounded-md'>
-            <SiVite className ='text-5xl'/>
+         <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
+            <SiVite className ='text-5xl' color = '#646CFF'/>
     
         </div>
         </div>
