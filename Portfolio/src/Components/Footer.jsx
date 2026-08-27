@@ -1,6 +1,6 @@
 import { MapPin } from 'lucide-react'
 import React from 'react'
-import { FaGithub, FaInstagram, FaLinkedin, FaTwitter } from 'react-icons/fa'
+import { FaGithub, FaInstagram, FaLinkedin, FaTwitter,FaReddit } from 'react-icons/fa'
 import { SiGmail,} from 'react-icons/si'
 
 const Footer = () => {
@@ -15,11 +15,12 @@ const Footer = () => {
                 <SiGmail className ='mt-3 ml-1 '/>
                 < MapPin className ='mt-3 '/>
             </div>
-            <div className ='flex items-center justify-start gap-5 mt-30  cursor-pointer'>
-                <FaGithub/>
-                <FaInstagram/>
-                <FaTwitter/>
-                <FaLinkedin/>
+            <div className ='flex gap-x-5 mt-10 '>
+                      <a  href='https://github.com/vader-72'><FaGithub className ='text-2xl' /></a>
+                      <a href='https://x.com/vader_072'><FaTwitter className ='text-2xl'/></a>
+                      <a href='https://www.instagram.com/_sadiq__072/'><FaInstagram className ='text-2xl'/></a>
+                      <a href='https://www.linkedin.com/in/muhammad-sadiq-07a45334a/'><FaLinkedin className ='text-2xl'/></a>
+                      <a  href='https://www.reddit.com/user/_vader_072/'><FaReddit className ='text-2xl' /></a>
             </div>
             <div className ='py-10 text-sm font-semibold'>
                <p>Made with passion </p>  

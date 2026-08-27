@@ -7,6 +7,7 @@ import { FaTwitter } from 'react-icons/fa'
 import { FaPhone } from 'react-icons/fa'
 import { SiGmail } from 'react-icons/si'
 import { MapPin } from 'lucide-react'
+import { FaReddit } from 'react-icons/fa'
 
 
 const Info = () => {
@@ -36,7 +37,7 @@ const Info = () => {
           <a href='https://x.com/vader_072'><FaTwitter className ='text-2xl'/></a>
           <a href='https://www.instagram.com/_sadiq__072/'><FaInstagram className ='text-2xl'/></a>
           <a href='https://www.linkedin.com/in/muhammad-sadiq-07a45334a/'><FaLinkedin className ='text-2xl'/></a>
-          
+          <a  href='https://www.reddit.com/user/_vader_072/'><FaReddit className ='text-2xl' /></a>
         </div>
     </div>
 
