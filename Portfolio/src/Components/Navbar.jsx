@@ -1,6 +1,7 @@
 import React from 'react'
 import logo from '../assets/sadiq.png'
-import {Sun, Moon} from "lucide-react";
+import {Sun, Moon , ArrowRight} from "lucide-react";
+
 
 
 const Navbar = ({darkMode ,setDarkMode}) => {
@@ -10,25 +11,32 @@ const Navbar = ({darkMode ,setDarkMode}) => {
         
     }
   return (
-    <nav className = 'flex fixed top-1  rounded-md  justify-between w-full  bg-white dark:bg-black text-gray-700 dark:text-gray-400'>
+    <nav className = 'fixed inset-x-4 top-4 md:inset-x-8 rounded-3xl  px-4 py-2  flex items-center justify-between bg-white/90 dark:bg-black/80 backdrop:blur-lg  border border-gray-200/60 dark:border-gray-800/60 shadow-lg shadow-black/5'>
         
-           < a href ='/home' className = 'm-3 flex items-center gap-2 '>
-            <img className = 'h-8 w-8 rounded-full'src ={logo}/>
-            <span className ='text-sm font-bold'>Sadiq.dev</span>
-           </a>
         
-        <div className= 'items-center flex p-5 gap-x-10 text-sm font-bold   '> 
-            <a className ='rounded-md p-2 hover:bg-indigo-100 hover:text-indigo-700 transition-all dark:hover:bg-teal-900 dark:hover:text-teal-600' href= '/home'>Home</a>
-            <a className ='rounded-md p-2 hover:bg-indigo-100 hover:text-indigo-700 transition-all dark:hover:bg-teal-900 dark:hover:text-teal-600' href= '/about'>About</a>
-            <a className ='rounded-md p-2 hover:bg-indigo-100 hover:text-indigo-700 transition-all dark:hover:bg-teal-900 dark:hover:text-teal-600' href= '/projects'>Projects</a>
-            <a className ='rounded-md p-2 hover:bg-indigo-100 hover:text-indigo-700 transition-all dark:hover:bg-teal-900 dark:hover:text-teal-600' href= '/contact'>Contact</a>
+        < a href ='/home' className = ' flex items-center gap-2 '>
+            <img className = 'h-10 w-10 rounded-full'src ={logo}/>
+            <div className ='flex-col flex leading-tight'>
+                <span className ='text-sm font-bold text-gray-700 dark:text-gray-400'>Sadiq.dev</span>
+                <span className ='text-[10px] font-medium  tracking-widest text-gray-400 dark:text-gray-500'>Engineer</span>
+            </div>
+            
+        </a>
+        
+        
+        <div className= 'hidden md:flex items-center justify-between gap-x-5 text-sm font-bold text-gray-700 dark:text-gray-400  '> 
+            <a className ='rounded-lg px-3 py-2 hover:bg-indigo-100 hover:text-indigo-700 transition-all dark:hover:bg-teal-900 dark:hover:text-teal-600' href= '/home'>Home</a>
+            <a className ='rounded-lg px-3 py-2 hover:bg-indigo-100 hover:text-indigo-700 transition-all dark:hover:bg-teal-900 dark:hover:text-teal-600' href= '/about'>About</a>
+            <a className ='rounded-lg px-3 py-2 hover:bg-indigo-100 hover:text-indigo-700 transition-all dark:hover:bg-teal-900 dark:hover:text-teal-600' href= '/projects'>Projects</a>
+            <a className ='rounded-lg px-3 py-2 hover:bg-indigo-100 hover:text-indigo-700 transition-all dark:hover:bg-teal-900 dark:hover:text-teal-600' href= '/contact'>Contact</a>
             
         </div>
-        <div className ='mr-7 items-center justify-between '>
-            <button className = 'p-3 cursor-pointer' onClick = {toggleMode}>{darkMode?<Sun size = {18}/>:<Moon size ={18}/>}</button>
-            <button className ='bg-gray-950 dark:bg-gray-100 text-gray-100 dark:text-gray-950 hover:opacity-85 transition-all rounded-md mt-4 cursor-pointer  py-1 font-semibold text-sm px-3 '>Hire Me</button>
+        <div className =' flex  justify-between items-center gap-x-5  '>
+            <button className = 'cursor-pointer text-gray-950 dark:text-gray-300' onClick = {toggleMode}>{darkMode?<Sun size = {18}/>:<Moon size ={18}/>}</button>
+            <button className ='bg-gray-950 dark:bg-gray-100 text-gray-100 dark:text-gray-950 hover:bg-gray-700 dark:hover:bg-gray-300 transition-all rounded-md cursor-pointer py-2 font-semibold text-sm px-5 flex items-center gap-x-2'>Hire Me<ArrowRight size ={12}/></button>
             
         </div>
+        
 
     </nav>
   )
