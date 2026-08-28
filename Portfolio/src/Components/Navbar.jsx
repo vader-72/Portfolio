@@ -32,7 +32,7 @@ const Navbar = ({darkMode ,setDarkMode}) => {
             
         </div>
         <div className =' flex justify-between items-center gap-x-5  '>
-            <button className = 'cursor-pointer hover:scale-115 duration-500 transition-all ease-in-out bg-gray-100 border-1 border-gray-200 dark:border-gray-950 dark:bg-black px-2 py-1 rounded-lg  text-gray-950 dark:text-gray-300' onClick = {toggleMode}>{darkMode?<Sun size = {18}/>:<Moon size ={18}/>}</button>
+            <button className = 'cursor-pointer hover:scale-115 duration-500 transition-all ease-in-out bg-gray-100 border-1 border-gray-200 dark:border-gray-950 dark:bg-black px-2 py-2 rounded-lg  text-gray-950 dark:text-gray-300' onClick = {toggleMode}>{darkMode?<Sun size = {18}/>:<Moon size ={18}/>}</button>
             <button className ='bg-gray-950 dark:bg-gray-100 hover:scale-102 transition-all ease-in-out duration-500 text-gray-100 dark:text-gray-950 hover:opacity-80 transition-all rounded-lg cursor-pointer py-2 font-md text-sm px-5 flex items-center gap-x-2'>Hire Me<ArrowRight size ={12}/></button>
             
         </div>

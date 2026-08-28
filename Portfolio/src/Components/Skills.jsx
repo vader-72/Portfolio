@@ -8,6 +8,7 @@ import {
   FaNodeJs,
   FaGitAlt,
   FaGithub,
+  FaCode,  
 } from "react-icons/fa";
 
 import {
@@ -17,19 +18,17 @@ import {
   SiTailwindcss,
   SiMongodb,
   SiExpress,
-  SiRedux,
   SiVite,
   SiPostman,
-  SiFigma
 } from "react-icons/si";
 
 const Skills = () => {
   return (
     <div className=' bg-black flex items-start w-full flex-col not-italic mt-40 text-gray-100'>
         <div className ='mb-20 '>
-        <h1 className = 'flex-start text-9xl font-bold text-teal-500 ml-10 '>SKILLS.</h1>
+        <h1 className = 'flex-start text-9xl flex-col font-bold text-indigo-500 dark:text-teal-400 ml-10  '><span className='flex text-gray-100'>MY</span>SKILLS.</h1>
         
-        <h2 className ='mt-40 text-5xl font-semibold  ml-10 '>Languages</h2> 
+        <h2 className ='mt-40 text-5xl font-semibold ml-10 flex items-center gap-x-5 '><FaCode className ='flex text-indigo-500'/>Languages</h2> 
         <div className ='  font-semibold flex items-start gap-20'>
            <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40  transition-all  hover:scale-110 duration-800 ease-in-out rounded-md hover:bg-gray-800'>
            
