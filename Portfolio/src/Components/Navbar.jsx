@@ -11,7 +11,7 @@ const Navbar = ({darkMode ,setDarkMode}) => {
         
     }
   return (
-    <nav className = 'fixed inset-x-4 top-4 md:inset-x-8 rounded-2xl  px-4 py-2  flex items-center justify-between bg-white/85 dark:bg-black/80 backdrop:blur-3xl  border border-gray-200/60 dark:border-gray-800/60 shadow-lg shadow-black/5 dark:shadow-white/5'>
+    <nav className = 'fixed inset-x-4 top-4 md:inset-x-8 rounded-2xl  px-4 py-2 relative z-0 flex items-center justify-between bg-white/85 dark:bg-black/80 backdrop:blur-3xl  border border-gray-200/60 dark:border-gray-800/60 shadow-lg shadow-black/5 dark:shadow-white/5'>
         
         
         < a href ='/home' className = ' flex items-center gap-2 '>
