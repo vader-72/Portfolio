@@ -3,17 +3,18 @@ import logo from "../assets/sadiq.png"
 import Skills from './Skills'
 
 
+
 const About = () => {
   return (
     <div className='flex flex-col items-center justify-between font-semibold text-lg italic  w-full  bg-white dark:bg-black text-gray-700 dark:text-gray-400'>
         <div className =' not-italic mt-10'>
             <p className ='animate-bounce '>About Me</p>
-        <p className ='text-9xl text-teal-500'>The Developer.</p>
+        <p className ='text-9xl text-gray-950 dark:text-gray-50'>The <span className ='text-indigo-700 dark:text-teal-500'>Developer</span>.</p>
         </div>
-        <div className = 'flex items-center justify-between mt-40'>
+        <div className = 'flex items-center justify-between mt-30'>
         
         
-            <img className ='rounded-full w-80 h-80 ' src={logo}/>
+            <img className ='rounded-full hover:scale-110 transiton-all duration-500 ease-in-out w-80 h-80 ' src={logo}/>
         
         
          
@@ -30,6 +31,7 @@ const About = () => {
         
         
         </div>
+        <button className ='flex items-center justify-center animate-bounce mt-15 text-indigo-700 dark:text-teal-400'>SCROLL</button>
         <Skills/>
        
     </div>

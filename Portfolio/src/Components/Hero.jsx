@@ -6,8 +6,8 @@ const Hero = () => {
     <div className = 'flex items-start  justify-between  w-full bg-white dark:bg-black text-gray-700 dark:text-gray-400 ' >
         <div className ='mt-40 flex-col w-[40%] px-10 items-start '>
           <div className='flex'>
-            <span className ='text-7xl font-extrabold '>
-            SADIQ.</span>
+            <span className ='text-7xl font-extrabold text-gray-950 dark:text-gray-100 '>
+            SADIQ<span className='text-indigo-600 dark:text-teal-400'>.</span></span>
             
             </div>
             
@@ -22,10 +22,10 @@ const Hero = () => {
             </p>
             
             <div className ='mt-8 '>
-            <button className=' text-black cursor-pointer bg-teal-500 dark:bg-teal-600 rounded-full hover:bg-teal-700 transition-all px-2 py-2 font-bold text-sm '>
+            <button className=' text-black cursor-pointer hover:scale-105 duration-400 ease-in-out bg-teal-500 dark:bg-teal-600 rounded-full hover:opacity-80 transition-all px-2 py-2 font-bold text-sm '>
             View work
             </button>
-            <button  className='text-black cursor-pointer bg-teal-500 dark:bg-teal-600 hover:bg-teal-700 transition-all rounded-full px-2 py-2 font-bold text-sm'>
+            <button  className='text-black cursor-pointer hover:scale-105 duration-400 ease-in-out bg-teal-500 dark:bg-teal-600 hover:opacity-80 transition-all rounded-full px-2 py-2 font-bold text-sm'>
             Contact me 
             </button>
             </div>
@@ -36,7 +36,7 @@ const Hero = () => {
 
           </div>
           <div className ='flex mt-30'>
-           <img className ='rounded-xl  m-10 h-full w-full ' src ={logo} />
+           <img className ='rounded-xl  m-10 h-full w-full hover:scale-110 transiton-all duration-500 ease-in-out ' src ={logo} />
           </div>
        
         
