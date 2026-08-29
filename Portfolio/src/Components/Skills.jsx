@@ -1,3 +1,4 @@
+import { Wrench } from 'lucide-react';
 import React from 'react'
 import { 
   FaHtml5,
@@ -9,6 +10,7 @@ import {
   FaGitAlt,
   FaGithub,
   FaCode,  
+  FaWrench
 } from "react-icons/fa";
 
 import {
@@ -85,7 +87,7 @@ const Skills = () => {
         </div>
         
         </div>
-        <h2 className ='mt-40 text-5xl font-semibold ml-10 '>Tools</h2> 
+        <h2 className ='mt-40 text-5xl font-semibold ml-10 flex items-center gap-x-5 '><Wrench className ='flex mt-3 ' size ={40}/>Tools</h2> 
         <div className ='  font-semibold flex items-start gap-20 '>
            <div className ='p-10 mt-20 border-[1px] border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-indigo-950/40 hover:bg-gray-800 transition-all hover:scale-110 duration-800 ease-in-out rounded-md'>
            
