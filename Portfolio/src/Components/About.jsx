@@ -1,6 +1,7 @@
 import React from 'react'
 import logo from "../assets/sadiq.png"
 import Skills from './Skills'
+import { ArrowDown } from 'lucide-react'
 
 
 
@@ -31,7 +32,7 @@ const About = () => {
         
         
         </div>
-        <button className ='flex items-center justify-center animate-bounce mt-15 text-indigo-700 dark:text-teal-400'>SCROLL</button>
+        <button className ='flex flex-col items-center justify-center animate-bounce mt-15 text-indigo-700 dark:text-teal-400'>SCROLL<ArrowDown className ='flex'/></button>
         <Skills/>
        
     </div>

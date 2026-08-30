@@ -14,7 +14,7 @@ const Info = () => {
   return (
     <div className ='w-full bg-white dark:bg-black text-gray-700 dark:text-gray-400 font-semibold '>
         <div className ='py-20  flex-col'>
-          <h1 className='text-5xl px-15 '>Contact Information</h1>
+          <h1 className='text-5xl px-15 text-indigo-700 dark:text-teal-400'>Contact Information</h1>
           <p className='mt-10 text-sm text-gray-400  w-120 dark:text-gray-500 px-15'>Whether you're looking to build something new, solve a problem, or simply connect, I'm always open to interesting conversations and new opportunities.</p>
         <div className='p-4 items-center flex gap-5 mt-10 px-15 text-sm '>
           <SiGmail className ='text-3xl '/>
